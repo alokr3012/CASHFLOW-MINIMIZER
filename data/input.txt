@@ -1,0 +1,11 @@
+5
+World_Bank 2 Google_Pay PayTM
+Bank_B 1 Google_Pay
+Bank_C 1 Google_Pay
+Bank_D 1 PayTM
+Bank_E 1 PayTM
+4
+Bank_B World_Bank 300
+Bank_C World_Bank 700
+Bank_D Bank_B 500
+Bank_E Bank_B 500
